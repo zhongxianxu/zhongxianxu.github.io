@@ -12,6 +12,7 @@
 ## 发表论文
 
 ### 期刊论文
+- [J32] Luo F, Duan L, Li Y, **Xu Z**. Online Tuning of SST Closure Coefficients via a Hybrid CNN-GNN-Reinforcement-Learning Framework for RANS Simulations, Results in Engineering, 2026, 114665. （SCI, **中科院1区**, TOP期刊）
 - [J31] **Xu Z**, He N, Feng X. Adaptive Event-Triggered Distributed MPC with Disturbance Observer Co-Design for Multi-Agent Systems[J]. International Journal of Control, Automation, and System, 2026. （SCI, **中科院3区**）
 - [J30] Ren J, Du J, Wang Q, Huang Z, Xu B, **Xu Z**. Robust Docking Control for Probe-and-Drogue Refueling System with Input Delay and Disturbances[J]. International Journal of Control, Automation, and Systems, 2026, 24(9): 2500-2512.（SCI, **中科院3区**）
 - [J29] Liu Y, **Xu Z\***, He N, He L, Cheng F. Self Attention Network-Based Auto-Tuning MPC for Mobile Robot Systems[J]. International Journal of Intelligent Robotics and Applications, 2025. （SCI, **中科院4区**, 通讯作者）
